@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#b08d2f" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#0B1A2B"/>
+  <!-- Simple hammer+wrench glyph -->
+  <g transform="translate(40,30)">
+    <path d="M0 50 l40 -40 l20 20 l-10 10 l10 10 l-10 10 l-10 -10 l-10 10 z" fill="url(#gold)"/>
+    <rect x="32" y="10" width="10" height="80" rx="5" fill="url(#gold)"/>
+    <path d="M90 30 a20 20 0 1 1 0 40 l-12 12 l-12 -12 l12 -12 a20 20 0 0 1 12 -28z" fill="none" stroke="url(#gold)" stroke-width="8"/>
+  </g>
+  <text x="200" y="95" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800">
+    MrFixItAll
+  </text>
+  <text x="200" y="140" fill="url(#gold)" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="2">
+    HANDYMAN
+  </text>
+</svg>
